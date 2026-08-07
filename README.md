@@ -1,4 +1,10 @@
-# Atualizador de estoque — r2-dash → Google Sheets
+# Unbrand — ferramentas de operação
+
+- **[Rotina semanal de vendas](docs/rotina-semanal.md)** — checklist do que
+  olhar todo dia e em cada dia da semana (Full, reposição, promoções, Ads,
+  ofertas relâmpago, saúde da conta) no Mercado Livre, Shopee e Shein.
+
+## Atualizador de estoque — r2-dash → Google Sheets
 
 Script Python que lê o estoque de produtos em `https://r2-dash.vercel.app/produto`
 e atualiza a coluna de estoque de uma planilha do Google Sheets, preservando a
